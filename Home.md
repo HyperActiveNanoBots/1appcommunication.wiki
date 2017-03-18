@@ -1,6 +1,7 @@
 Welcome to the 1appcommunication wiki!
 
-First of all i put images then after we discuss contents.
+First of all i put images then after we discuss contents. 
+This is the pictorial representation of webRTC.
 
 ![](http://webrtc-security.github.io/images/diagram_1_en.png)
 
